@@ -90,7 +90,6 @@ Podcasts
 ### Shop
 
 #### [Saint Nicolas Tee](https://www.darrenvandam.com/shop/p/saint-nicolas-tee)
-#### [Saint Nicolas Tee](https://www.darrenvandam.com/shop/p/saint-nicolas-tee)
 
 <table>
   <tr>
